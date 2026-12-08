@@ -44,7 +44,7 @@ screenshots/
 1. Clone o repositório:
 ```bash
 git clone https://github.com/sergiojr16/organizar-screeshots-tibia.git
-cd organizar-screeshots-tibia
+cd organizar-screenshots-tibia
 ```
 
 2. Execute o script:
