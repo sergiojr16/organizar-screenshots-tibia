@@ -1,4 +1,4 @@
-# Tibia Screenshot Organizer
+# Organizar Screenshots Tibia
 
 Script em Python para automatizar a organização e renomeação de screenshots do jogo Tibia, agrupando os arquivos por personagem e tipo de evento.
 
@@ -38,8 +38,8 @@ screenshots/
 
 ### Opção 1: Executável para Windows (Recomendado — sem instalar Python)
 
-1. Acesse a aba **[Releases](https://github.com/sergiojr16/organizar-screeshots-tibia/releases)** deste repositório.
-2. Na versão mais recente, baixe o arquivo `.zip` em **Assets** (ex: `tibia-screenshot-organizer-v1.0.0-win64.zip`).
+1. Acesse a aba **[Releases](https://github.com/sergiojr16/organizar-screenshots-tibia/releases)** deste repositório.
+2. Na versão mais recente, baixe o arquivo `.zip` em **Assets** (ex: `organizar-screenshots-tibia-v1.0.0-win64.zip`).
 3. Extraia todo o conteúdo do `.zip` para uma pasta de sua preferência.
 4. Abra a pasta extraída e execute o arquivo `organizar_screenshots_tibia.exe`.
 5. Aguarde a conclusão no terminal e pressione **Enter** para encerrar.
@@ -48,10 +48,10 @@ screenshots/
 
 ### Opção 2: Executando o código-fonte (Python 3)
 
-1. Clone o repositório:
+1. Clone o repositório e acesse a pasta:
 ```bash
-git clone [https://github.com/sergiojr16/organizar-screeshots-tibia.git](https://github.com/sergiojr16/organizar-screeshots-tibia.git)
-cd organizar-screeshots-tibia
+git clone https://github.com/sergiojr16/organizar-screenshots-tibia.git
+cd organizar-screenshots-tibia
 ```
 
 2. Execute o script:
