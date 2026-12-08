@@ -43,7 +43,7 @@ screenshots/
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/sergiojr16/organizar-screeshots-tibia.git
+git clone https://github.com/sergiojr16/organizar-screenshots-tibia.git
 cd organizar-screenshots-tibia
 ```
 
